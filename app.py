@@ -14,7 +14,7 @@ DEEPGRAM_API_KEY = os.getenv("DEEPGRAM_API_KEY")
 # ==========================================
 # 2. UI STYLING
 # ==========================================
-st.set_page_config(page_title="MannMitra - AI Mental Health Companion", page_icon="🌿", layout="wide")
+st.set_page_config(page_title="MindCare - AI Mental Health Companion", page_icon="🌿", layout="wide")
 
 st.markdown("""
 <style>
@@ -95,7 +95,7 @@ brain_name = GEMINI_MODEL if os.getenv("GEMINI_API_KEY") else "Offline replies (
 
 with st.sidebar:
     st.image("https://cdn-icons-png.flaticon.com/512/4712/4712038.png", width=80)
-    st.title("MannMitra")
+    st.title("MindCare")
 
     st.markdown(f"""
     <div class="glass-card" style="border-left: 5px solid #4CAF50;">
@@ -119,7 +119,7 @@ with st.sidebar:
         with st.expander("See Injected Protocol"):
             st.info(st.session_state.last_rag_context)
 
-st.title("🌿 MannMitra - AI Mental Health Companion")
+st.title(" MindCare - AI Mental Health Companion")
 st.markdown("#### *How are you feeling right now?*")
 
 if "messages" not in st.session_state: st.session_state.messages = []
