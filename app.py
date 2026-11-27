@@ -3,6 +3,15 @@ import requests
 import base64
 import os
 
+# Load Gemini API key from Streamlit Secrets
+try:
+    if "GEMINI_API_KEY" in st.secrets:
+        os.environ["GEMINI_API_KEY"] = str(
+            st.secrets["GEMINI_API_KEY"]
+        ).strip()
+except Exception:
+    pass
+
 from knowledge_base import clinical_protocols
 from mannmitra import GEMINI_MODEL, analyze, generate_reply
 
