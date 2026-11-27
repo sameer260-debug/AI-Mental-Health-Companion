@@ -1,4 +1,4 @@
-"""MannMitra - AI Mental Health Companion: the ML portion, usable without the Streamlit app.
+"""MindCare - AI Mental Health Companion: the ML portion, usable without the Streamlit app.
 
     python mannmitra.py                 interactive chat
     python mannmitra.py "some text"     classify one message and print the reply
@@ -219,7 +219,7 @@ def main():
         print_result(" ".join(sys.argv[1:]))
         return
 
-    print("MannMitra - AI Mental Health Companion")
+    print("MindCare - AI Mental Health Companion")
     print("A research prototype, not medical care. Type 'quit' to exit.\n")
     load_models()
     while True:
