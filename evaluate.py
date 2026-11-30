@@ -1,4 +1,4 @@
-"""Check the MannMitra classifier and safety gate.
+"""Check the MindCare classifier and safety gate.
 
     python evaluate.py --probes-only    sample sentences on the shipped model (a few seconds)
     python evaluate.py                  also a held-out evaluation (about 3 minutes)
